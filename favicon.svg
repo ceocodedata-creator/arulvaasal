@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><title>Arulvaasal app icon (dark)</title><defs><radialGradient id="ibdarkbg" cx="512" cy="470" r="720" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#43190a"/><stop offset=".5" stop-color="#1e0b05"/><stop offset="1" stop-color="#0d0604"/></radialGradient></defs><rect width="1024" height="1024" fill="url(#ibdarkbg)"/><g transform="translate(512,508) scale(.80) translate(-512,-474)"><defs>
+    <linearGradient id="icdarkg" x1="0" y1="176" x2="0" y2="846" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffe08a"/><stop offset=".55" stop-color="#e9b949"/><stop offset="1" stop-color="#a8741e"/></linearGradient>
+    <linearGradient id="icdarkgh" x1="210" y1="0" x2="814" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#a8741e"/><stop offset=".5" stop-color="#ffe08a"/><stop offset="1" stop-color="#a8741e"/></linearGradient>
+    <linearGradient id="icdarkbowl" x1="0" y1="700" x2="0" y2="760" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#a8741e"/></linearGradient>
+    <radialGradient id="icdarkdoor" cx="512" cy="560" r="330" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="rgba(255,170,70,.30)"/><stop offset="1" stop-color="rgba(255,140,40,0)"/></radialGradient>
+    <radialGradient id="icdarkfl" cx="512" cy="640" r="300" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fffdf2"/><stop offset=".28" stop-color="#ffe08a"/><stop offset=".6" stop-color="#ffa53c"/><stop offset="1" stop-color="#d8461a"/></radialGradient>
+    <radialGradient id="icdarkcore" cx="512" cy="660" r="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff"/><stop offset=".65" stop-color="#fff6d0"/><stop offset="1" stop-color="#ffe9a8"/></radialGradient>
+    <radialGradient id="icdarkglow" cx="512" cy="540" r="250" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffc864" stop-opacity=".5"/><stop offset=".5" stop-color="#ff9d3c" stop-opacity=".14"/><stop offset="1" stop-color="#ff9d3c" stop-opacity="0"/></radialGradient>
+  </defs>
+    <path d="M300,846 L300,540 C300,392 388,300 462,240 C490,217 508,198 512,166 C516,198 534,217 562,240 C636,300 724,392 724,540 L724,846 Z" fill="url(#icdarkdoor)"/><circle cx="512" cy="540" r="250" fill="url(#icdarkglow)"/>
+    <path d="M300,846 L300,540 C300,392 388,300 462,240 C490,217 508,198 512,166 C516,198 534,217 562,240 C636,300 724,392 724,540 L724,846" fill="none" stroke="url(#icdarkg)" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M352,846 L352,552 C352,420 426,340 486,286 C500,274 508,262 512,246 C516,262 524,274 538,286 C598,340 672,420 672,552 L672,846" fill="none" stroke="url(#icdarkg)" stroke-width="10" stroke-linecap="round" opacity=".75"/>
+    <path d="M210,872 H814" stroke="url(#icdarkgh)" stroke-width="42" stroke-linecap="round"/>
+    <circle cx="512" cy="100" r="28" fill="#c4142c"/>
+    <path d="M512,688C429.5,688 409.7,605.5 441.1,539.5C469.1,480.1 503.8,437.2 518.6,358C545,427.3 594.5,476.8 607.7,546.1C620.9,618.7 587.9,688 512,688Z" fill="url(#icdarkfl)"/>
+    <path d="M512,674C471.2,674 461.3,631 476.9,596.6C490.8,565.6 507.9,543.3 515.3,502C528.3,538.1 552.9,563.9 559.4,600C565.9,637.9 549.6,674 512,674Z" fill="url(#icdarkcore)"/>
+    <path d="M408,700 C420,770 604,770 616,700 Z" fill="url(#icdarkbowl)"/>
+    <ellipse cx="512" cy="701" rx="104" ry="9" fill="#a8741e" opacity=".55"/></g></svg>
